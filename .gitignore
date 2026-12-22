@@ -6,3 +6,5 @@ htmlcov/
 .venv/
 data/messages.json
 data/messages.json.tmp
+
+data/messages.json.*.tmp
